@@ -16,9 +16,3 @@ Currently exploring **C, modern C++, and Rust**.
 ## Technologies
 
 C · C++ · Rust · Lua · Go · Qt · Linux · Docker · AWS · Jenkins
-
-## GitHub
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=AAS-EMB&theme=transparent&hide_border=true&show_icons=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AAS-EMB&theme=transparent&hide_border=true&layout=compact)
